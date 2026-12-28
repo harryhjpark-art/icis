@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>ICIS 브리핑 · 처음 설정</title>
+<link href="style.css" rel="stylesheet">
+</head><body>
+<main class="lock"><div class="lockbox">
+  <div class="brand"><span class="tag">ICIS</span> 브리핑 · 처음 설정</div>
+  <form id="f">
+    <p>앱 비밀번호를 정하면 이 기기에서 잠금 열쇠를 만듭니다. <b>비밀번호는 이 화면 밖으로 나가지 않습니다.</b></p>
+    <label for="p1">새 비밀번호 (10자 이상)</label>
+    <input id="p1" type="password" minlength="10" maxlength="128" required autocomplete="new-password">
+    <label for="p2">한 번 더</label>
+    <input id="p2" type="password" minlength="10" maxlength="128" required autocomplete="new-password">
+    <div id="err" role="alert"></div>
+    <button class="primary" id="go" type="submit">열쇠 만들기</button>
+  </form>
+  <section id="done" hidden>
+    <p><b>다 됐습니다.</b> 아래 글자 전체를 복사해서 Claude 대화창에 붙여 넣어 주세요. 비밀번호 없이는 쓸모없는 잠긴 열쇠라 붙여 넣어도 안전합니다.</p>
+    <textarea id="out" readonly rows="8"></textarea>
+    <button class="primary" id="copy" type="button">전체 복사</button>
+    <p class="note">비밀번호를 잊으면 열 수 없습니다. 이 화면을 다시 열어 새 열쇠를 만들면, 그 뒤 브리핑부터 새 비밀번호로 열립니다.</p>
+  </section>
+</div></main>
+<script type="module" src="setup.js"></script>
+</body></html>

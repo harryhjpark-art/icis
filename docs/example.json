@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "kind": "daily",
+  "date": "2026-12-23",
+  "title": "예시: 유럽 PET 공급 빠듯, 동남아 PET 반덤핑 조사",
+  "summary": [
+    "예시 문장입니다. 유럽 PET 생산 감축으로 아시아산 수요가 늘고 있습니다.",
+    "예시 문장입니다. 유럽 PO 설비 불가항력으로 PG·폴리올 대체 공급 수요가 생겼습니다.",
+    "예시 문장입니다. 중동 해상 리스크로 유가가 올라 운임·보험 확인이 필요합니다."
+  ],
+  "deals": [
+    {
+      "name": "폴리부텐 유럽 판매",
+      "status": "1분기 가격 협의"
+    },
+    {
+      "name": "PIA 미국 입찰",
+      "status": "2027 입찰 준비"
+    },
+    {
+      "name": "PET/PTA 유럽 거래처",
+      "status": "1분기 오퍼"
+    },
+    {
+      "name": "EVA 공급",
+      "status": "연간계약"
+    },
+    {
+      "name": "유럽 거래처 대체 공급",
+      "status": ""
+    },
+    {
+      "name": "신규 개발",
+      "status": ""
+    }
+  ],
+  "news": [
+    {
+      "rank": 1,
+      "relevance": 5,
+      "business": "PET/PTA 유럽 거래처",
+      "product": "PET / PTA",
+      "headline": "예시: 유럽 PET 생산 감축, 아시아산 수입원가 상승",
+      "detail": "유럽 생산자들이 감산하고 수입원가가 €100/t 이상 올랐다는 예시.",
+      "impact": "유럽 PET 공급 빠듯",
+      "action": "1분기 한국산 PET/PTA 오퍼 업데이트",
+      "links": [
+        "https://subscriber.icis.com/news/"
+      ],
+      "followUp": {
+        "deal": "PET/PTA 유럽 거래처",
+        "how": "유럽 내 공급이 줄어 한국산 오퍼 가격을 지킬 여지가 생겼습니다. 한국 공급사 직거래로 넘어가지 않게 물류·결제 조건을 함께 제시하는 게 좋습니다.",
+        "next": "1분기 선적 가능 물량 확인 후 업데이트 오퍼 발송",
+        "who": "영업팀",
+        "due": "12/30"
+      }
+    },
+    {
+      "rank": 2,
+      "relevance": 4,
+      "business": "유럽 거래처 대체 공급",
+      "product": "PO / PG",
+      "headline": "예시: 유럽 A사 PO 20만t 불가항력, 수 주 예상",
+      "detail": "프랑스 설비 원료 부족으로 불가항력 선언이라는 예시.",
+      "impact": "유럽 PG·폴리올 공급↓",
+      "action": "한국 PG·폴리올 물량 문의",
+      "links": [
+        "https://subscriber.icis.com/news/"
+      ],
+      "followUp": {
+        "deal": "유럽 거래처 대체 공급",
+        "how": "이탈리아 폴리올·UPR 거래처가 대체 공급원을 찾을 가능성이 큽니다.",
+        "next": "한국 생산사 Q1 물량 확인 → 이탈리아 거래처에 오퍼",
+        "who": "영업팀",
+        "due": "12/30"
+      }
+    },
+    {
+      "rank": 3,
+      "relevance": 4,
+      "business": "신규 개발",
+      "product": "PET",
+      "headline": "예시: 동남아 수입국, 특정국산 PET 반덤핑 조사 개시",
+      "detail": "조사 대상국 물량이 연 30만t 규모라는 예시.",
+      "impact": "대체 수요↑",
+      "action": "동남아 컨버터에 한국산 PET 타진",
+      "links": [
+        "https://subscriber.icis.com/news/"
+      ],
+      "followUp": {
+        "deal": "신규 개발",
+        "how": "기존 거래가 없는 시장이라 신규 개발 건입니다. 조사 결과가 나오기 전 장기 공급 의향을 먼저 확보하는 게 유리합니다.",
+        "next": "컨버터 5곳 리스트업, 샘플·오퍼 준비",
+        "who": "신규 개발 담당",
+        "due": "1월 2주"
+      }
+    },
+    {
+      "rank": 4,
+      "relevance": 3,
+      "business": "",
+      "product": "원유",
+      "headline": "예시: 중동 해상 리스크로 Brent $90대",
+      "detail": "",
+      "impact": "원가↑, 선적 지연↑",
+      "action": "진행 중인 오퍼 유효기간 단축",
+      "links": [
+        "https://subscriber.icis.com/news/"
+      ]
+    },
+    {
+      "rank": 5,
+      "relevance": 1,
+      "business": "",
+      "product": "메탄올",
+      "headline": "예시: 유럽 1분기 메탄올 계약가 상승",
+      "detail": "",
+      "impact": "유럽 메탄올↑",
+      "action": "모니터링",
+      "links": [
+        "https://subscriber.icis.com/news/"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "who": "한국 PG 생산사",
+      "what": "Q1 수출 물량 문의",
+      "due": "12/30",
+      "isNew": true,
+      "deal": "유럽 거래처 대체 공급"
+    },
+    {
+      "who": "영업팀",
+      "what": "진행 중인 오퍼 유효기간 단축",
+      "due": "오늘",
+      "isNew": false
+    }
+  ],
+  "prices": [
+    {
+      "name": "Brent 2월물",
+      "value": "$90.00/bbl",
+      "change": "+2.50"
+    }
+  ],
+  "sections": [
+    {
+      "group": "품목별 동향",
+      "title": "GLYCOL",
+      "items": [
+        {
+          "label": "MEG(아시아)",
+          "text": "예시: 1월 계약가 소폭 하락.",
+          "links": [
+            "https://subscriber.icis.com/news/"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "품목별 동향",
+      "title": "PLASTIC",
+      "items": [
+        {
+          "label": "EVA",
+          "text": "예시: 한국 A사 1월 셧다운 예정.",
+          "partner": true,
+          "links": [
+            "https://subscriber.icis.com/news/",
+            "https://subscriber.icis.com/news/"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "지역별 시장",
+      "title": "유럽",
+      "items": [
+        {
+          "text": "예시: 프로필렌 12월 계약 하락.",
+          "links": [
+            "https://subscriber.icis.com/news/"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "공급 이벤트 트래커",
+      "title": "",
+      "items": [
+        {
+          "label": "PO / PG — 유럽 A사",
+          "text": "예시: 불가항력 · 20만t · 12/16~ · 진행 중",
+          "links": [
+            "https://subscriber.icis.com/news/"
+          ]
+        }
+      ]
+    }
+  ],
+  "makers": [
+    {
+      "region": "한국",
+      "company": "예시 화학 A",
+      "detail": "예시: 크래커 정기보수 후 정상 가동",
+      "partner": true,
+      "links": [
+        "https://subscriber.icis.com/news/"
+      ]
+    }
+  ],
+  "coverage": {
+    "seen": 120,
+    "included": 64,
+    "note": "예시: 가격 평가만 있는 기사와 중복 기사는 제외"
+  }
+}

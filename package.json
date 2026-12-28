@@ -1,0 +1,12 @@
+{
+  "name": "icis-brief",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "seal": "node tools/seal.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
